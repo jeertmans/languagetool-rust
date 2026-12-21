@@ -15,12 +15,12 @@ repos:
   - id: trailing-whitespace
     exclude: ^tests/
 - repo: https://github.com/igorshubovych/markdownlint-cli
-  rev: v0.48.0
+  rev: v0.50.1
   hooks:
   - id: markdownlint-fix
     args: [--ignore, LICENSE.md]
 - repo: https://github.com/macisamuele/language-formatters-pre-commit-hooks
-  rev: v2.16.0
+  rev: v2.17.0
   hooks:
   - id: pretty-format-yaml
     args: [--autofix]
@@ -42,7 +42,7 @@ repos:
     types: [rust]
     args: []
 - repo: https://github.com/codespell-project/codespell
-  rev: v2.4.2
+  rev: v2.4.3
   hooks:
   - id: codespell
     args:
